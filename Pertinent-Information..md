@@ -80,7 +80,7 @@ motion. These types of sensors measures only infrared radiation,rather than 
  Working principle - Working of Permanent Magnet Stepper Motor. The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.
 
 7.Jumper wires:
-
+![](https://img.dxcdn.com/productimages/sku_146935_1.jpg)
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.
 
 8.Adapter :
