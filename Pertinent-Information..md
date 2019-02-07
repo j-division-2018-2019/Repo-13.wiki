@@ -40,11 +40,14 @@ These are some of the robots which use multiple gear systems for the movement of
 A description for such materials is given below:
 
 1. Servo motor:
+
 Working principle - Servo motor works on PWM (Pulse
 width modulation) principle, means its angle of rotation is
 controlled by the duration of applied pulse to its Control PIN.
 
 2. Arduino mega 2560:
+
+![](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
 Working principle - The Arduino Mega 2560 is a
 microcontroller board based on the ATmega2560 (datasheet). It
 has 54 digital input/output pins (of which 14 can be used as PWM
@@ -61,6 +64,9 @@ Two or more meshing gears, working in a sequence, are called
 a gear train or a transmission.
 
 4.Ir sensor:
+
+![](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg)
+
 Working principle - An infrared sensor is an electronic
 device, that emits in order to sense some aspects of the surroundings.
 An IR sensor can measure the heat of an object as well as detects the
@@ -69,23 +75,28 @@ motion. These types of sensors measures only infrared radiation,rather than 
 5.Potentiometer:
         Working principle - The principle of the potentiometer is that: For a wire having uniform area of cross section and uniform composition, the potential drop is directly proportional to the length of wire. The above principle is valid when potentiometer is used in comparing the EMF of two cells.
 
-6.Stepper motor:
-      Working principle - Working of Permanent Magnet Stepper Motor. The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.
+6.Stepper motor
+
+ Working principle - Working of Permanent Magnet Stepper Motor. The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.
 
 7.Jumper wires:
-       Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.
+
+Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.
 
 8.Adapter :
      Working: AC adaptor works by having a transformer, a rectifying circuit and a capacitor to filter the signal. Input AC signal directly enters in the primary coil of the transformer. Transformer steps down the input AC voltage and gives low AC voltage as output from the secondary coils.
 
 9. 7805 Ic:
+
+![](https://4.imimg.com/data4/EQ/LR/MY-23669504/7805-ic-250x250.jpg)
       7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.
 
 10.LED:
      Working Principle: A light-emitting diode is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.
 
 11.Channel Relay:
-       Working principle - A relay is an electromagnetic switch that is used to turn on and turn off a circuit by a low power signal, or where several circuits must be controlled by one signal. ... The switching mechanism is carried out with the help of the electromagnet. There are also other operating principles for its working. 
+
+ Working principle - A relay is an electromagnetic switch that is used to turn on and turn off a circuit by a low power signal, or where several circuits must be controlled by one signal. ... The switching mechanism is carried out with the help of the electromagnet. There are also other operating principles for its working. 
 
 12.Breadboards:
        Working principle - Breadboards are designed to work with through-hole electronic components. These components have long metal leads that are designed to be inserted through holes in a printed circuit board (PCB) that are plated with a thin copper coating, which allows the components' leads to be soldered to the board.
