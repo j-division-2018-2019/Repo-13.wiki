@@ -3,7 +3,7 @@
 * Need Statement: Rope Walking Robot
 * Designers: Kaustubh,Kartikay,Manish,Fatir
 * Clients: Rhaghuraj Sir
-* Users : Pharmacist
+* Users : Pharmacist and supermarkets.
 
  Questions  | Answer
  ----------|-------
