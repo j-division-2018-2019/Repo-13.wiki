@@ -10,16 +10,16 @@
  How will the robot be used? | Identify objectives| To transport domestic materials
  In which sector will it be used? | Identify objectives| Pharmacy shops and retail stores
  How much can it cost? |Identify constraints| At most Rs 4000
- What is the maximum weight of the robot? | Identify constraints|1.5 kg 
- What is the maximum weight the robot can lift? |Identify constraints| 20 g
+ What is the maximum weight of the robot? | Identify constraints|1.2 kg 
+ What is the maximum weight the robot can lift? |Identify constraints| 100 g
  What are the dimensions of the robot?  |Identify constraints| 20x20x20 cm
- How will the robot be able to carry an object? | identify function| yes 
+ Will the robot be able to carry an object? | identify function| yes 
  Will the robot stop when done?| identify function | Some notification would be there
  The following was the information obtained through basic research and customer interaction.
 
  Observation from survey | Requirments
  ------------------------|--------
- Based on the weight of other robots what is the weight of the robot | On average weight is 1.5 kg
+ Based on the weight of other robots what is the weight of the robot | On average weight is 1.2 kg
  What is the cost of robots observed | A maximum of rs 4000 
  How much payload can be carried by the other robots? | 10-15 g
 
