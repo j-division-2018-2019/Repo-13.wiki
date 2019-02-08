@@ -34,18 +34,23 @@
 2. Prioritize the identified design objectives
 
 
-Goals | Safety | Balance | User friendly| Score
---------------|----------|----------------|---------------|------
-Safety        | ****   |      1         |      1        |   2
-Balance       | 0      |      ***       |      1        |   1
-User Friendly | 0      |      0         |      ****     |   0
+Goals | Safety | Stability | Automated| spacious| Score
+--------------|----------|----------------|---------------|------|----
+Safety        | ****   |      1         |      1        |   0 | 2
+Stability      | 0      |      ***       |      1        |   1| 2
+Automated | 0      |      0         |      ****     |   1| 1 
+Spacious| 0    |   0  | 0   |   ***** | 0 
 
 
 Rank the objectives in order of decreasing value of importance and the list is
  
   1.Safety(To safely deliver the product on the other end).
-  2.Balance
-  3.User Friendly
+
+  2.Stability
+
+  3.Automated
+   
+  4. Spacious 
 
 ## Problem Definition Version 1.1
 
