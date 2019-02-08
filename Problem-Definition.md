@@ -10,6 +10,7 @@
  How will the robot be used? | To transport domestic materials
  How much can it cost? | At most Rs 4000
  In which sector will it be used? | Pharmacy shops and retail stores
+ What is the maximum weight of the robot? | 750 g 
  What is the maximum weight the robot can lift? | 20 g
  What are the dimensions of the robot?  | 20x20x20 cm
 
@@ -18,7 +19,7 @@
  Observation from survey | Requirments
  ------------------------|--------
  Based on the weight of other robots what is the weight of the robot | On average weight is 750 g
- What is the cost of robots observed | Between Rs 3000 and rs 3500
+ What is the cost of robots observed | A maximum of rs 4000 
  How much payload can be carried by the other robots? | 10-15 g
 
 1. Prepare a list of design objectives
@@ -30,17 +31,17 @@
 2. Prioritize the identified design objectives
 
 
-Goals | Safety | Cost friendly | User friendly | Score
+Goals | Safety | Balance | User friendly | | Score
 ------|--------|----------------|---------------|------
 Safety | ****   |      1         |      1        |   2
-Cost friendly| 0   |      ***       |      1        |   1
+Balance| 0   |      ***       |      1        |   1
 User Friendly| 0   |      0         |      ****       |   0
 
 
 Rank the objectives in order of decreasing value of importance and the list is
  
   1.Safety(To safely deliver the product on the other end).
-  2.Cost friendly
+  2.Blance
   3.User Friendly
 
 ## Problem Definition Version 1.1
@@ -58,7 +59,8 @@ Safe,cost friendly,user-friendly machine for domestic usage with maximum weight 
 
 ### 4. Establish Function.
 
- 1. The robot should identify that an object has been placed and has to pick it up.
+ 1. The robot should identify that an object has been placed.
+ 2. The robot should be able to extend its arm to grab the object.
  3. The robot should traverse the rope holding the object while maintaining perfect balance.
  4. On reaching the destination, a light should switch on as to showcase the end of task.
 
