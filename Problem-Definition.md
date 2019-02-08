@@ -23,7 +23,7 @@
  ------------------------|--------
  Based on the weight of other robots what is the weight of the robot | On average weight is 1.2 kg
  What is the cost of robots observed | A maximum of rs 4000 
- How much payload can be carried by the other robots? | 10-15 g
+ How much payload can be carried by the other robots? | 100 g
 
 1. Prepare a list of design objectives
     a. Firstly the robot should be stable on the rope.
