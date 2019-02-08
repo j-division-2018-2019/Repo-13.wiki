@@ -5,20 +5,21 @@
 * Clients: Rhaghuraj Sir
 * Users : Pharmacist and supermarkets.
 
- Questions  | Answer
- ----------|-------
- How will the robot be used? | To transport domestic materials
- How much can it cost? | At most Rs 4000
- In which sector will it be used? | Pharmacy shops and retail stores
- What is the maximum weight of the robot? | 750 g 
- What is the maximum weight the robot can lift? | 20 g
- What are the dimensions of the robot?  | 20x20x20 cm
-
+ Questions  | The Question helps the designer to| Answer
+ ----------|-------|-----------
+ How will the robot be used? | Identify objectives| To transport domestic materials
+ In which sector will it be used? | Identify objectives| Pharmacy shops and retail stores
+ How much can it cost? |Identify constraints| At most Rs 4000
+ What is the maximum weight of the robot? | Identify constraints|1.5 kg 
+ What is the maximum weight the robot can lift? |Identify constraints| 20 g
+ What are the dimensions of the robot?  |Identify constraints| 20x20x20 cm
+ How will the robot be able to carry an object? | identify function| yes 
+ Will the robot stop when done?| identify function | Some notification would be there
  The following was the information obtained through basic research and customer interaction.
 
  Observation from survey | Requirments
  ------------------------|--------
- Based on the weight of other robots what is the weight of the robot | On average weight is 750 g
+ Based on the weight of other robots what is the weight of the robot | On average weight is 1.5 kg
  What is the cost of robots observed | A maximum of rs 4000 
  How much payload can be carried by the other robots? | 10-15 g
 
@@ -51,18 +52,19 @@ Rank the objectives in order of decreasing value of importance and the list is
 ### 3. Identify constraints
    1. Size of the machine should be limited to 20x20x20 cm.
    2. Price of machine should be at most Rs.4000.
-   3. The machine should pickup a maximum weight of 20 g.
+   3. The machine should pickup a maximum weight of 100 g.
+   4. The weight of the machine should be at most 1200g 
 
 ## Problem Definition Version 1.2
 
-Safe,well balanced ,user-friendly machine for domestic usage with maximum weight carrying capacity of 20 g and of dimensions 20x20x20 cm in a max budget of Rs 4000.
+Safe,well balanced ,user-friendly machine for domestic usage with maximum weight carrying capacity of 20 g with dimensions 20x20x20 cm weighing at the most 1200g in a max budget of Rs 4000.
 
 ### 4. Establish Function.
 
  1. The robot should identify that an object has been placed.
- 2. The robot should be able to extend its arm to grab the object.
- 3. The robot should traverse the rope holding the object while maintaining perfect balance.
- 4. On reaching the destination, a light should switch on as to showcase the end of task.
+ 2. The robot should be capable of holding objects.
+ 3. The robot should traverse the rope holding the object.
+ 4. On reaching the destination, a notification should be there as to showcase the end of task.
 
 ## Problem Definition Version 1.3
 
