@@ -34,7 +34,7 @@
 Goals | Safety | Balance | User friendly | | Score
 ------|--------|----------------|---------------|------
 Safety | ****   |      1         |      1        |   2
-Balance| 0   |      ***       |      1        |   1
+Balance | 0      |      ***       |      1        |   1
 User Friendly| 0   |      0         |      ****       |   0
 
 
