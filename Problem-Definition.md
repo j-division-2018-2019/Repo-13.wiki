@@ -30,16 +30,16 @@
 2. Prioritize the identified design objectives
 
 
-Goals | Efficiency | Cost friendly | User friendly | Score
+Goals | Safety | Cost friendly | User friendly | Score
 ------|--------|----------------|---------------|------
-Efficiency | ****   |      1         |      1        |   2
+Safety | ****   |      1         |      1        |   2
 Cost friendly| 0   |      ***       |      1        |   1
 User Friendly| 0   |      0         |      ****       |   0
 
 
 Rank the objectives in order of decreasing value of importance and the list is
  
-  1.Efficient(To safely deliver the product on the other end).
+  1.Safety(To safely deliver the product on the other end).
   2.Cost friendly
   3.User Friendly
 
@@ -50,11 +50,11 @@ Rank the objectives in order of decreasing value of importance and the list is
 ### 3. Identify constraints
    1. Size of the machine should be limited to 20x20x20 cm.
    2. Price of machine should be at most Rs.4000.
-   3. The machine should pickup a maximum weight of 20gm.
+   3. The machine should pickup a maximum weight of 20 g.
 
 ## Problem Definition Version 1.2
 
-Efficient,cost friendly,user-friendly machine for domestic usage with maximum weight carrying capacity of 20gm and of dimensions 20x20x20 cm in a max budget of Rs 4000.
+Safe,cost friendly,user-friendly machine for domestic usage with maximum weight carrying capacity of 20 g and of dimensions 20x20x20 cm in a max budget of Rs 4000.
 
 ### 4. Establish Function.
 
@@ -62,8 +62,8 @@ Efficient,cost friendly,user-friendly machine for domestic usage with maximum we
  3. The robot should traverse the rope holding the object while maintaining perfect balance.
  4. On reaching the destination, a light should switch on as to showcase the end of task.
 
-## Problem Defination Version 1.3
+## Problem Definition Version 1.3
 
-Design an efficient,cost friendly and user friendly robot for domestic usage, capable of identifying and picking up an object and is able to traverse the rope with balance and display lights on completion of the task, all the while with a maximum carrying weight of 20 g,  size 20x20x20 cm and a max budget of Rs 4000.
+Design an Safe,cost friendly and user friendly robot for domestic usage, capable of identifying and picking up an object and is able to traverse the rope with stability and display lights on completion of the task, all the while with a maximum carrying weight of 20 g,  size 20x20x20 cm and a max budget of Rs 4000.
 
  
