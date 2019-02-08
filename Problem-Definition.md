@@ -7,8 +7,10 @@
 
  Questions  | The Question helps the designer to| Answer
  ----------|-------|-----------
- How will the robot be used? | Identify objectives| To transport domestic materials
+ How will the robot be used? | Identify objectives| To transport materials
  In which sector will it be used? | Identify objectives| Pharmacy shops and retail stores
+ Do you want the design to have two arms or four arms?|Identify objectives| Depend, on which offers better output
+ What kind of energy source will be used? | Identify objectives| It is battery operated.
  How much can it cost? |Identify constraints| At most Rs 4000
  What is the maximum weight of the robot? | Identify constraints|1.2 kg 
  What is the maximum weight the robot can lift? |Identify constraints| 100 g
