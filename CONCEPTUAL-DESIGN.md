@@ -1,8 +1,8 @@
 ## CONCEPTUAL DESIGN PROCESS
 
 ### BLACK BOX
-
-
+![](https://user-images.githubusercontent.com/47131203/52963104-f21b6900-33c4-11e9-941d-0b9085a287bf.png)
+### Glass box
 
 
 ### **MORPHOLOGICAL CHART**
