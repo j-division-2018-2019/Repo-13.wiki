@@ -5,3 +5,4 @@ PICKUP AND PLACE|Extendable arm with grabbing| Hook and Cage| Electromagnet|Bion
 Movement| Four arm| Two arm | Roller mechanism | Piston mechanism|
 Obstruction Detection| I.R censor| Rod and Brake| Ultrasonic censor| Laser detection|
 Notification| Buzzer| Flag| L.E.D | Cloud messaging|
+
