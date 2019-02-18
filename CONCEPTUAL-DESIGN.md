@@ -1,14 +1,39 @@
 ## CONCEPTUAL DESIGN PROCESS
+## PROBLEM DEFINITION 
+Design an Safe,well balanced and user friendly robot for domestic usage, capable of identifying and picking up an object and is able to traverse the rope with stability and display lights on completion of the task, all the while with a maximum carrying weight of 20 g, size 20x20x20 cm and a max budget of Rs 4000.
 
 ### BLACK BOX
 ![](https://user-images.githubusercontent.com/47131203/52963104-f21b6900-33c4-11e9-941d-0b9085a287bf.png)
-### Glass box
-![](https://user-images.githubusercontent.com/47131203/52963227-3870c800-33c5-11e9-84b4-cab74ccb6cea.png)
+## Glass box
+![](https://user-images.githubusercontent.com/47131203/52963374-9d2c2280-33c5-11e9-8f6c-bb87ea9e47ac.PNG)
 ### **MORPHOLOGICAL CHART**
 FUNCTION| 1 | 2 | 3 | 4 |
 --------|---|---|---|---|
 PICKUP AND PLACE|Extendable arm with grabbing| Hook and Cage| Electromagnet|Bionic snake actuator|
 Movement| Four arm| Two arm | Roller mechanism | Piston mechanism|
-Obstruction Detection| I.R censor| Rod and Brake| Ultrasonic censor| Laser detection|
+Obstruction Detection| I.R sensor| Rod and Brake| Ultrasonic sensor| Laser detection|
 Notification| Buzzer| Flag| L.E.D | Cloud messaging|
+Power supply| Battery| Wired connection | Solar energy| 
+User input  | Mobile/PC app| Switch | Bluetooth 
 
+## LIST OF FUNCTIONS
+ 1. Pick and place.
+ 2. Movement.
+ 3. Detection of obstruction.
+ 4. Notification.
+ 5. Power supply.
+
+## USER INTERACTION
+
+USER INTERACTION| SYSTEM RESPONSE
+----------------|----------------
+ 1.Turn on the system | 2. System is activated
+ 3.Place the load |4.Detects the load
+ 5.Input to pickup load| 6. Picks up the Load
+ ------                | 7. Stores Load
+ ------                | 8. Starts moving
+ ------                | 9. Detects Obstruction(if any)
+ ------                | 10. Stops and Notifies 
+ 11.User input to deliver load| 12. Delivers Load
+
+## FUNCTION TREE
