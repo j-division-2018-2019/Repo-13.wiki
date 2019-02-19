@@ -40,4 +40,6 @@ USER INTERACTION| SYSTEM RESPONSE
 1.
 ![](https://user-images.githubusercontent.com/47131203/52986493-c7a9ca00-341d-11e9-9e03-af374ae89bb3.jpg)
 2.
+![](https://user-images.githubusercontent.com/47131203/52986694-777f3780-341e-11e9-9d94-a0b54d13f5e5.jpg)
+3.
 
