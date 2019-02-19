@@ -36,4 +36,6 @@ USER INTERACTION| SYSTEM RESPONSE
  ------                | 10. Stops and Notifies 
  11.User input to deliver load| 12. Delivers Load
 
-## FUNCTION TREE
+## CONCEPTUAL DESIGN
+1.
+![](https://user-images.githubusercontent.com/47131203/52986493-c7a9ca00-341d-11e9-9e03-af374ae89bb3.jpg)
