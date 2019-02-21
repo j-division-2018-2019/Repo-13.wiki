@@ -5,7 +5,7 @@ Design an Safe,well balanced and user friendly robot for domestic usage, capable
 ### BLACK BOX
 ![](https://user-images.githubusercontent.com/47131203/52963104-f21b6900-33c4-11e9-941d-0b9085a287bf.png)
 ## Glass box
-![](https://user-images.githubusercontent.com/47131203/5298)
+![](https://user-images.githubusercontent.com/47131203/53191529-0f08a400-3632-11e9-8dc2-31ee76f7039d.png)
 ### **MORPHOLOGICAL CHART**
 FUNCTION| 1 | 2 | 3 | 4 |
 --------|---|---|---|---|
