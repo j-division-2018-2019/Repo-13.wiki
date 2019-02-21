@@ -11,4 +11,30 @@ Portability|5
 ## PUGH Chart
 Objective| Weightage| Design 1| Design 2| Design 3| Design 4
 ---------|----------|---------|---------|---------|---------
-Stability|       
+Stability| 7| ++ |  +  | Datum  | 0 
+Automated| 6| + | 0 | Datum  | -
+Safety | 8| ++ | 0 | Datum | 0
+Portability| 5| 0| ++| Datum| +
+ +Score | - | 36 | 17 | Datum | 5
+ -Score  | - | 0| 0 | Datum | -6
+ Total| -| 36| 18 | Datum | -1
+## Justification
+Design No.| Objective | Score | Justification
+----------|-----------|-------|---------------
+1.| Stability| 14| The sliding mechanism is firm and suitable for heavy payload.
+1.| Automated| 6| Comparatively the model has better mechanism with same controls.
+1.| Safety | 16| Since a mechanical arm and the sliding mechanism is used , payload is transported safely.
+1.| Portability| 0| 
+2.| Stability | 7| Single actuator movement provides satisfactory stability.
+2.| Automated| 0| 
+2.| Safety | 0 | 
+2.| Portability| 10| The dimensions are pretty small for a machine and can be  considered portable.
+3.| Stability| -| Datum
+3.| Automated| - | Datum
+3.| Safety | - |Datum
+3.| Portability| - | Datum
+4.| Stability | 0|
+4.| Automated| -6| A two arm mechanism is not sturdy but demands equal controls as other Designs. 
+4.| Safety | 0|
+4.| Portability | 5 | With less arms comes more Portability.
+## Selected Design
