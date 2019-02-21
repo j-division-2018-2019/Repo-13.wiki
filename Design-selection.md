@@ -46,3 +46,68 @@ SI.no| Subsystem name
 2.| Movement system 
 3.| Obstruction detection system 
 4.| Notification system 
+
+
+Types of Interactions :
+
+Material Interaction : Solids , liquids and gases that flow from one sub system to next.
+
+Energy Interaction : Energies that must be transmitted or shielded between sub systems.
+
+Data Interaction : Signals (tactile , acoustic , electrical , visual , etc ) that must be processed from one sub system to the next.
+
+Spatial Interaction : Geometrical dimensions , degrees of freedom , tolerances and constraints that must be maintained between the sub system.
+
+Lifting subsystem:
+
+** | Movement subsystem | obstruction detection | notification
+---|--------------------|-----------------------|------------
+Energy interaction | Yes    | No     | No     
+Data interaction |  Yes  | No    | No    
+material interaction |  Yes  | No    | No    
+spatial interaction |  Yes  | No    | No    
+
+When the lifting subsystem is used there is heavy co-relation on all interaction levels with the movement subsystem.
+
+
+Movement subsystem:
+
+** | lifting subsystem | obstruction detection | notification
+---|--------------------|-----------------------|------------
+Energy interaction |  No  |   No  |   No  
+Data interaction | No   |  Yes   |    Yes 
+material interaction |No    | No   | No    
+spatial interaction |  No  |  No   |    No 
+
+The movement subsystem takes data inputs from obstruction detection subsystem and gives data output to notification subsystem.
+
+Obstruction detection subsystem:
+
+** | lifting subsystem | Movement subsystem | notification
+---|--------------------|-----------------------|------------
+Energy interaction |NO    |  NO   | NO    
+Data interaction |  NO  |  Yes   | No    
+material interaction | NO   |  NO   | NO     
+spatial interaction |  NO  |   NO  |  NO
+   
+The obstruction detection system gives data input to the movement system about obstacles.
+
+Notification subsystem:
+
+** | lifting subsystem | obstruction detection | Movement subsystem
+---|--------------------|-----------------------|------------
+Energy interaction |  NO  |NO     |  NO   
+Data interaction |  NO  |    YES |     YES
+material interaction | NO   | NO    |    NO 
+spatial interaction |   NO |   NO  |     NO
+
+The notification system is basically data based and works by receiving signals from obstruction and movement system
+
+Component Hierarchy:
+
+Subsystems | components
+-----------|------------
+ Lifting subsystem |
+ Movement subsystem |
+ obstruction detection |
+ Notification  |
