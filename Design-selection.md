@@ -11,4 +11,4 @@ Portability|5
 ## PUGH Chart
 Objective| Weightage| Design 1| Design 2| Design 3| Design 4
 ---------|----------|---------|---------|---------|---------
-Stabilty      
+Stability|       
