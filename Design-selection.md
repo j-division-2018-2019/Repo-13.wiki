@@ -38,3 +38,4 @@ Design No.| Objective | Score | Justification
 4.| Safety | 0|
 4.| Portability | 5 | With less arms comes more Portability.
 ## Selected Design
+![](https://user-images.githubusercontent.com/47131203/52986493-c7a9ca00-341d-11e9-9e03-af374ae89bb3.jpg)
