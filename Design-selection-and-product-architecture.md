@@ -57,48 +57,27 @@ Spatial Interaction : Geometrical dimensions , degrees of freedom , tolerances a
 
 subsystem:Pick and place with movement system
 
-** | Movement subsystem | obstruction detection | notification
----|--------------------|-----------------------|------------
-Energy interaction | Yes    | No     | No     
-Data interaction |  Yes  | No    | No    
-material interaction |  Yes  | No    | No    
-spatial interaction |  Yes  | No    | No    
+** |Obstruction detection and Notification system 
+---|--------------------
+Energy interaction | No      
+Data interaction |  Yes     
+material interaction |  No      
+spatial interaction |  No     
 
-When the lifting subsystem is used there is heavy co-relation on all interaction levels with the movement subsystem.
+When the lifting and movement subsystem is used there is data interaction with obstruction detection and notification subsystem. 
 
 
-Movement subsystem:
+subsystem: Obstruction detection and Notification system 
 
-** | lifting subsystem | obstruction detection | notification
----|--------------------|-----------------------|------------
-Energy interaction |  No  |   No  |   No  
-Data interaction | No   |  Yes   |    Yes 
-material interaction |No    | No   | No    
-spatial interaction |  No  |  No   |    No 
+** |Pick and place with movement system
+---|--------------------
+Energy interaction | No      
+Data interaction |  Yes     
+material interaction |  No      
+spatial interaction |  No    
 
-The movement subsystem takes data inputs from obstruction detection subsystem and gives data output to notification subsystem.
+The Obstruction detection and Notification system gives data input to be acted upon to the Pick and place with movement system
 
-Obstruction detection subsystem:
-
-** | lifting subsystem | Movement subsystem | notification
----|--------------------|-----------------------|------------
-Energy interaction |NO    |  NO   | NO    
-Data interaction |  NO  |  Yes   | No    
-material interaction | NO   |  NO   | NO     
-spatial interaction |  NO  |   NO  |  NO
-   
-The obstruction detection system gives data input to the movement system about obstacles.
-
-Notification subsystem:
-
-** | lifting subsystem | obstruction detection | Movement subsystem
----|--------------------|-----------------------|------------
-Energy interaction |  NO  |NO     |  NO   
-Data interaction |  NO  |    YES |     YES
-material interaction | NO   | NO    |    NO 
-spatial interaction |   NO |   NO  |     NO
-
-The notification system is basically data based and works by receiving signals from obstruction and movement system
 
 Component Hierarchy:
 
