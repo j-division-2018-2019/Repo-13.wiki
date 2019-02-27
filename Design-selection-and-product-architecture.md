@@ -1,4 +1,4 @@
-# Design selection
+# Design selection and product architecture
 ## Clustering of subsystems:
 ![](https://user-images.githubusercontent.com/47131203/53191529-0f08a400-3632-11e9-8dc2-31ee76f7039d.png)
 ## Weight assigned to Objectives
