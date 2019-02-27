@@ -42,11 +42,8 @@ Design No.| Objective | Score | Justification
 ## Identified list of Subsystems 
 SI.no| Subsystem name
 -----|---------------
-1.| Picking and placing system
-2.| Movement system 
-3.| Obstruction detection system 
-4.| Notification system 
-
+1.| Pick and place with movement system
+2.| Obstruction detection and Notification system 
 
 Types of Interactions :
 
@@ -58,7 +55,7 @@ Data Interaction : Signals (tactile , acoustic , electrical , visual , etc ) tha
 
 Spatial Interaction : Geometrical dimensions , degrees of freedom , tolerances and constraints that must be maintained between the sub system.
 
-Lifting subsystem:
+subsystem:Pick and place with movement system
 
 ** | Movement subsystem | obstruction detection | notification
 ---|--------------------|-----------------------|------------
