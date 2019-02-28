@@ -1,6 +1,6 @@
 # Design selection and product architecture
 ## Clustering of subsystems:
-![](https://user-images.githubusercontent.com/47131203/53191529-0f08a400-3632-11e9-8dc2-31ee76f7039d.png)
+![](https://user-images.githubusercontent.com/47131203/53541046-0afee980-3b3e-11e9-8cb9-6425e93bcdcb.png)
 ## Weight assigned to Objectives
 Objectives|Weightage
 ----------|---------
@@ -38,7 +38,7 @@ Design No.| Objective | Score | Justification
 4.| Safety | 0|
 4.| Portability | 5 | With less arms comes more Portability.
 ## Selected Design
-![](https://user-images.githubusercontent.com/47131203/52986493-c7a9ca00-341d-11e9-9e03-af374ae89bb3.jpg)
+
 ## Identified list of Subsystems 
 SI.no| Subsystem name
 -----|---------------
