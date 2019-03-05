@@ -83,7 +83,7 @@ Component Hierarchy:
 
 Subsystems | components
 -----------|------------
- Lifting subsystem |
- Movement subsystem |
- obstruction detection |
- Notification  |
+ Lifting subsystem | Mechanical arm
+ Movement subsystem | Sliding bar
+ obstruction detection | IR sensor
+ Notification  | LED display
