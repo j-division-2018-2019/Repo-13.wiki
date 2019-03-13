@@ -33,7 +33,7 @@ Sl.no| Part name| Material with which the part is made up| Description| Quantity
 ![](https://user-images.githubusercontent.com/47131203/54255536-8620c080-457e-11e9-8d1d-3a8f130498d6.png)
 
 2.Obstruction detection and sensing 
-
+![](https://user-images.githubusercontent.com/47131203/54255626-e0ba1c80-457e-11e9-96ff-01b497f1679c.PNG)
    
 
 
