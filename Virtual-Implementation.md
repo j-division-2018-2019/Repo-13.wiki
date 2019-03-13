@@ -30,7 +30,9 @@ Sl.no| Part name| Material with which the part is made up| Description| Quantity
 
 ## Flowcharts
 1. Pick, place and movement
- 
+![](https://user-images.githubusercontent.com/47131203/54255536-8620c080-457e-11e9-8d1d-3a8f130498d6.png)
+
+2.Obstruction detection and sensing 
 
    
 
