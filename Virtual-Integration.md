@@ -20,4 +20,5 @@ Sl.no| Part name| Material with which the part is made up| Description| Quantity
 15| Notification LEDs| -----| LED bulbs | 2|----
 
 ## Complete Flow chart
+![](https://user-images.githubusercontent.com/47131203/54577617-7b54a880-4a22-11e9-89e8-4e7529ed2194.png)
 
