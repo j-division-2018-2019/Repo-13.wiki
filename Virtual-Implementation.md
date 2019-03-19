@@ -36,5 +36,8 @@ Sl.no| Part name| Material with which the part is made up| Description| Quantity
 ![](https://user-images.githubusercontent.com/47131203/54255626-e0ba1c80-457e-11e9-96ff-01b497f1679c.PNG)
    
 ## CIRCUITRY
- 
+ Obstruction detection and notification 
+ ![](https://user-images.githubusercontent.com/47131203/54577862-63c9ef80-4a23-11e9-91b2-b5bd680b865b.png)
 
+ Movement and pick place
+ 
