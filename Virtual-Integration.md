@@ -22,3 +22,4 @@ Sl.no| Part name| Material with which the part is made up| Description| Quantity
 ## Complete Flow chart
 ![](https://user-images.githubusercontent.com/47131203/54577617-7b54a880-4a22-11e9-89e8-4e7529ed2194.png)
 
+![](https://user-images.githubusercontent.com/47131203/54578044-244fd300-4a24-11e9-85d1-71075ed4c26d.png)
