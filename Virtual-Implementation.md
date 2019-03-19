@@ -40,4 +40,4 @@ Sl.no| Part name| Material with which the part is made up| Description| Quantity
  ![](https://user-images.githubusercontent.com/47131203/54577862-63c9ef80-4a23-11e9-91b2-b5bd680b865b.png)
 
  Movement and pick place
- 
+ ![](https://user-images.githubusercontent.com/47131203/54578044-244fd300-4a24-11e9-85d1-71075ed4c26d.png)
