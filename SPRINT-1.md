@@ -30,6 +30,6 @@ Spatial Interaction|1|-
 Material Interaction|-|1
 Energy Interaction| 1| -
 ## Circuitry
-![](https://user-images.githubusercontent.com/47131203/54578044-244fd300-4a24-11e9-85d1-71075ed4c26d.png) 
+![](https://user-images.githubusercontent.com/47131203/57325659-25e66f00-7128-11e9-9391-a700854990b7.PNG)
 ## Code
 ## Photo 
