@@ -6,6 +6,7 @@
 1.Pick , place and movement
 ## 3D model 
 ![](https://user-images.githubusercontent.com/47131203/57344742-079f6400-7166-11e9-9194-a965c4e1b7bd.PNG)
+
 Sl.no| Part name| Material with which the part is made up| Description| Quantity| Fabrication if needed
 -----|----------|----------------------------------------|------------|---------|----------------------
 1| Gears| Acrylic sheet| Tough, light,precise dimensions| 2| Cutting
