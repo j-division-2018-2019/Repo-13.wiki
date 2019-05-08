@@ -14,7 +14,9 @@ Sl.no| Part name| Material with which the part is made up| Description| Quantity
 8| Jumper wires | ----| For circuit connections| 25| ---
 9| Bolts and nuts| ----|  Used in connecting two parts| 15 each|--
 10| Frame body | Acrylic sheet | The main body consisting all the components|1| Cutting and drilling
-
+11| Aluminium Rods| --| Used for the Gear shafts| 4| 6mm Diameter 
+## 3-D Model of the subsystem
+![](https://user-images.githubusercontent.com/47131203/57344742-079f6400-7166-11e9-9194-a965c4e1b7bd.PNG)
 ## Fabrication Process
 Sl.no| Part| Material| Fabrication 
 -----|-----|---------|------------
@@ -22,6 +24,17 @@ Sl.no| Part| Material| Fabrication
 2|Clips| Acrylic| 4mm acrylic sheet is cut 5*2 cm dimensions and holes are drilled
 3|Sliding Arms| Acrylic| 4mm acrylic is cut and smoothed to get the proper shape
 
+## Explanation of fabrication procedure
+1.According to the dimensions of the 3D model all the acrylic items are cut out.
+
+2.Later ready-made gears are used for the operations
+
+3.Aluminium 6mm diameter rods are used as shafts   
+
+4.later the arms are bent as per requirement using a blow torch 
+
+5.Lastly all the components are assembled and connections are made.
+ 
 ## Interaction Aspects of Sprint 1
 SL|Control|Storage
 -----|-------|-------
@@ -32,4 +45,7 @@ Energy Interaction| 1| -
 ## Circuitry
 ![](https://user-images.githubusercontent.com/47131203/57325659-25e66f00-7128-11e9-9391-a700854990b7.PNG)
 ## Code
+![](https://user-images.githubusercontent.com/47131203/57345115-4eda2480-7167-11e9-896f-4ac4f195037d.PNG)
+## Stateflow
+![](https://user-images.githubusercontent.com/47131203/57345167-73360100-7167-11e9-90e2-2d0885e1cb68.PNG)
 ## Photo 
