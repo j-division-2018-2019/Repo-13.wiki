@@ -1,4 +1,6 @@
 # Virtual integration
+## 3D Model
+![](https://user-images.githubusercontent.com/47131203/57344742-079f6400-7166-11e9-9194-a965c4e1b7bd.PNG)
 ## Complete Bill of materials(BOM)
 
 Sl.no| Part name| Material with which the part is made up| Description| Quantity| Fabrication if needed
@@ -17,9 +19,10 @@ Sl.no| Part name| Material with which the part is made up| Description| Quantity
 12| Covering body| Acrylic sheet| Protective cover for the sensor component| 1| Cutting 
 13| Jumper wires| ----| For making connections in the circuit | 5 | --
 14| Breadboard | ----| For multiple and branched connections| 1| ---
-15| Notification LEDs| -----| LED bulbs | 2|----
+15| Bluetooth module| -----| For input data | 1|----
 
 ## Complete Flow chart
 ![](https://user-images.githubusercontent.com/47131203/54577617-7b54a880-4a22-11e9-89e8-4e7529ed2194.png)
+## Complete Circuit
+![](https://user-images.githubusercontent.com/47131203/57346886-fd816380-716d-11e9-95ca-a3b5eba69faf.PNG)
 
-![](https://user-images.githubusercontent.com/47131203/54578044-244fd300-4a24-11e9-85d1-71075ed4c26d.png)
