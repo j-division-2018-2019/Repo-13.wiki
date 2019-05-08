@@ -26,6 +26,6 @@ Material Interaction|-|1
 ## CODE
 IR and Bluetooth inputs are given in the code as shown in sprint 1
 ## App Screen
-![](https://user-images.githubusercontent.com/47131203/57345813-f5272980-7169-11e9-93ca-e32360118634.jpg)
+![](https://user-images.githubusercontent.com/47131203/57346143-19373a80-716b-11e9-9f12-187a25a39671.jpg)
 ## Code For the App
 ![](https://user-images.githubusercontent.com/47131203/57346089-e5f4ab80-716a-11e9-8007-ea690c66027e.PNG)
